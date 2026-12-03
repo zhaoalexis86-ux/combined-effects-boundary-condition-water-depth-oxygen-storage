@@ -1,9 +1,10 @@
 # Combined Effects of Boundary Condition and Water Depth on Oxygen Storage and Redistribution in a Micro-Nano Bubble Water Column
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.0000000.svg)](https://doi.org/10.5281/zenodo.0000000)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24778548.svg)](https://doi.org/10.5281/zenodo.24778548)
 
-> The DOI badge above is a placeholder. It is replaced with the real concept DOI
-> once this repository has been archived by Zenodo (see **Archiving & DOI** below).
+> **Concept DOI:** [10.5281/zenodo.24778548](https://doi.org/10.5281/zenodo.24778548) — always
+> resolves to the latest archived version.
+> **This version (v0.1.0):** [10.5281/zenodo.24778549](https://doi.org/10.5281/zenodo.24778549).
 
 ## Overview
 
@@ -39,20 +40,25 @@ cd combined-effects-boundary-condition-water-depth-oxygen-storage
 
 ## Archiving & DOI
 
-1. The repository is linked to Zenodo through the Zenodo GitHub integration.
-2. Creating a GitHub **Release** (e.g. `v0.1.0`) makes Zenodo archive that snapshot and
-   mint a version DOI.
-3. The DOI of the first release is the **concept DOI**; it always resolves to the newest
-   version, while every release keeps its own version DOI.
+This repository is archived by [Zenodo](https://zenodo.org) through the Zenodo GitHub
+integration. Every published GitHub **Release** is archived automatically:
+
+| | DOI |
+| --- | --- |
+| Concept (all versions) | [10.5281/zenodo.24778548](https://doi.org/10.5281/zenodo.24778548) |
+| v0.1.0 | [10.5281/zenodo.24778549](https://doi.org/10.5281/zenodo.24778549) |
+
+The concept DOI always resolves to the newest version; each release keeps its own
+version DOI. Cite the concept DOI unless you need to pin a specific version.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). Once the DOI is minted, cite it as:
+See [`CITATION.cff`](CITATION.cff). Cite the latest version as:
 
 ```text
 Wang, X. (2026). Combined Effects of Boundary Condition and Water Depth on Oxygen
 Storage and Redistribution in a Micro-Nano Bubble Water Column (v0.1.0) [Data set].
-Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Zenodo. https://doi.org/10.5281/zenodo.24778548
 ```
 
 ## Licence
