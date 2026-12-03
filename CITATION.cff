@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+type: dataset
+title: "Combined Effects of Boundary Condition and Water Depth on Oxygen Storage and Redistribution in a Micro-Nano Bubble Water Column"
+abstract: >-
+  Data and supporting material for a study on how the boundary condition at the water
+  surface and the water depth jointly control dissolved oxygen storage and redistribution
+  in a micro-nano bubble water column.
+authors:
+  - family-names: Wang
+    given-names: Xingyu
+version: 0.1.0
+date-released: 2026-12-03
+license: CC-BY-4.0
+keywords:
+  - micro-nano bubbles
+  - dissolved oxygen
+  - oxygen storage
+  - water depth
+  - boundary condition
+repository-code: "https://github.com/zhaoalexis86-ux/combined-effects-boundary-condition-water-depth-oxygen-storage"
