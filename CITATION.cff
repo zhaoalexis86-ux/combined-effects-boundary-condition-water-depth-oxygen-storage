@@ -1,22 +1,55 @@
 cff-version: 1.2.0
-message: "If you use this material, please cite it as below."
+message: "If you use these data, please cite this dataset and the associated article."
 type: dataset
 title: "Combined Effects of Boundary Condition and Water Depth on Oxygen Storage and Redistribution in a Micro-Nano Bubble Water Column"
 abstract: >-
-  Data and supporting material for a study on how the boundary condition at the water
-  surface and the water depth jointly control dissolved oxygen storage and redistribution
-  in a micro-nano bubble water column.
+  Source data for a study of how the gas-exchange boundary condition at the water surface
+  and the water depth jointly control dissolved oxygen storage and redistribution in a
+  micro-nano bubble water column, covering 72 h of standing time at three depths with air
+  and oxygen at two gas flow rates.
 authors:
+  - family-names: Ma
+    given-names: Jun
+    affiliation: "Key Laboratory of Intelligent Health Perception and Ecological Restoration of Rivers and Lakes, Ministry of Education, Hubei University of Technology, Wuhan 430068, PR China"
   - family-names: Wang
     given-names: Xingyu
-version: 0.1.0
-date-released: 2026-12-03
+    affiliation: "Key Laboratory of Intelligent Health Perception and Ecological Restoration of Rivers and Lakes, Ministry of Education, Hubei University of Technology, Wuhan 430068, PR China"
+  - family-names: Xu
+    given-names: Yaqian
+    affiliation: "Key Laboratory of Intelligent Health Perception and Ecological Restoration of Rivers and Lakes, Ministry of Education, Hubei University of Technology, Wuhan 430068, PR China; State Key Laboratory of Water Resources Engineering and Management, Wuhan University, Wuhan 430072, PR China"
+  - family-names: Peng
+    given-names: Zekang
+    affiliation: "Key Laboratory of Intelligent Health Perception and Ecological Restoration of Rivers and Lakes, Ministry of Education, Hubei University of Technology, Wuhan 430068, PR China"
+  - family-names: Liu
+    given-names: Defu
+    affiliation: "Key Laboratory of Intelligent Health Perception and Ecological Restoration of Rivers and Lakes, Ministry of Education, Hubei University of Technology, Wuhan 430068, PR China"
+version: 0.2.0
+date-released: 2026-12-13
 license: CC-BY-4.0
 doi: 10.5281/zenodo.24778548
 keywords:
   - micro-nano bubbles
-  - dissolved oxygen
   - oxygen storage
-  - water depth
-  - boundary condition
+  - gas-exchange boundary
+  - bubble coarsening
+  - zeta potential
 repository-code: "https://github.com/zhaoalexis86-ux/combined-effects-boundary-condition-water-depth-oxygen-storage"
+references:
+  - type: article
+    title: "Combined effects of boundary condition and water depth on oxygen storage and redistribution in a micro-nano bubble water column"
+    authors:
+      - family-names: Ma
+        given-names: Jun
+      - family-names: Wang
+        given-names: Xingyu
+      - family-names: Xu
+        given-names: Yaqian
+      - family-names: Peng
+        given-names: Zekang
+      - family-names: Liu
+        given-names: Defu
+    journal: Journal of Water Process Engineering
+    volume: 94
+    start: 111357
+    year: 2026
+    doi: 10.1016/j.jwpe.2026.111357
