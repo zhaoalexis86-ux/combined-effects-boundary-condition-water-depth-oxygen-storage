@@ -22,7 +22,7 @@ authors:
   - family-names: Liu
     given-names: Defu
     affiliation: "Key Laboratory of Intelligent Health Perception and Ecological Restoration of Rivers and Lakes, Ministry of Education, Hubei University of Technology, Wuhan 430068, PR China"
-version: 0.3.0
+version: 0.4.0
 date-released: 2026-12-13
 license: CC-BY-4.0
 doi: 10.5281/zenodo.24778548
