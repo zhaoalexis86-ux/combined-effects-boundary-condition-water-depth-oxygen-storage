@@ -12,14 +12,11 @@ Source data for the article *Combined effects of boundary condition and water de
 oxygen storage and redistribution in a micro-nano bubble water column* (Journal of Water
 Process Engineering 94, 2026, 111357).
 
-The deposit holds the workbook behind the article's Figures 2–9 and Supplementary
-Tables S1–S3; see [**Data workbook**](#data-workbook-datadataxlsx) for the sheet list.
-
 ## Repository contents
 
 | Path | Description |
 | --- | --- |
-| `data/data.xlsx` | Workbook with the source data behind Figures 2–9 and Supplementary Tables S1–S3. |
+| `data/data.xlsx` | Data workbook. |
 | `CITATION.cff` | Machine-readable citation metadata (GitHub shows a *Cite this repository* button). |
 | `.zenodo.json` | Deposit metadata used by Zenodo when a GitHub release is archived. |
 | `LICENSE` | Licence of the deposited data. |
@@ -27,28 +24,12 @@ Tables S1–S3; see [**Data workbook**](#data-workbook-datadataxlsx) for the she
 The published article itself is not redistributed here; see
 [**Associated article**](#associated-article).
 
-## Data workbook (`data/data.xlsx`)
+## Data file
 
-Eleven worksheets, one per figure or supplementary table. Sheet names follow the figure
-numbering of the article; header rows carry the sampling times or parameter names, and the
-row labels identify the layer (surface / middle / bottom) or the treatment.
+`data/data.xlsx` contains 11 worksheets: `fig2`, `fig3`, `fig4`, `fig5`, `fig6`, `fig7`,
+`fig8`, `fig9`, `s1 T`, `s2zeta`, `s3surface tension`.
 
-| Sheet | Contents |
-| --- | --- |
-| `fig2` | Two panels: TGC vs DO (a) and TGC vs BEO (b). |
-| `fig3` | DO in the surface, middle and bottom layers normalised to the initial value (%), sampled over 0–30 h. |
-| `fig4` | Same layout as `fig3` for the second boundary condition. |
-| `fig5` | Time series sampled at 0, 3, 6, 12, 24, 48 and 72 h. |
-| `fig6` | Same sampling grid as `fig5` for the second condition. |
-| `fig7` | Layer-resolved series over 0–72 h showing the decline after 24 h. |
-| `fig8` | Same sampling grid as `fig7` for the second condition. |
-| `fig9` | Mean bubble size (nm) with error bars by layer over 0–72 h. |
-| `s1 T` | Water temperature versus preparation time, for O₂ and air at 150 and 250 mL/min. |
-| `s2zeta` | Zeta potential (mV) with standard error versus standing time, by layer. |
-| `s3surface tension` | Surface tension (mN/m) versus standing time, by layer. |
-
-Only the values used to draw the figures and tables are included. Raw instrument exports can
-be requested from the corresponding author.
+Row and column labels and units are as written in the workbook and have not been altered.
 
 ## Associated article
 

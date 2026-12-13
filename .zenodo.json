@@ -1,6 +1,6 @@
 {
   "title": "Combined Effects of Boundary Condition and Water Depth on Oxygen Storage and Redistribution in a Micro-Nano Bubble Water Column",
-  "description": "<p>Source data for the article <em>Combined effects of boundary condition and water depth on oxygen storage and redistribution in a micro-nano bubble water column</em>, Journal of Water Process Engineering 94 (2026) 111357, <a href=\"https://doi.org/10.1016/j.jwpe.2026.111357\">doi:10.1016/j.jwpe.2026.111357</a>.</p><p>The deposit contains <code>data/data.xlsx</code>, a workbook with 11 worksheets holding the source data behind the article's Figures 2-9 and Supplementary Tables S1-S3. Raw instrument exports are available from the corresponding author on request.</p>",
+  "description": "<p>Source data for the article <em>Combined effects of boundary condition and water depth on oxygen storage and redistribution in a micro-nano bubble water column</em>, Journal of Water Process Engineering 94 (2026) 111357, <a href=\"https://doi.org/10.1016/j.jwpe.2026.111357\">doi:10.1016/j.jwpe.2026.111357</a>.</p><p>The deposit contains <code>data/data.xlsx</code>, a workbook with 11 worksheets (<code>fig2</code> to <code>fig9</code>, <code>s1 T</code>, <code>s2zeta</code>, <code>s3surface tension</code>). Labels and units are as written in the workbook.</p>",
   "upload_type": "dataset",
   "publication_date": "2026-12-13",
   "creators": [
@@ -32,9 +32,7 @@
     "oxygen storage",
     "gas-exchange boundary",
     "bubble coarsening",
-    "zeta potential",
-    "dissolved oxygen",
-    "water depth"
+    "zeta potential"
   ],
   "related_identifiers": [
     {

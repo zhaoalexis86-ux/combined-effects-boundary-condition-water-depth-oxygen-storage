@@ -3,10 +3,9 @@ message: "If you use these data, please cite this dataset and the associated art
 type: dataset
 title: "Combined Effects of Boundary Condition and Water Depth on Oxygen Storage and Redistribution in a Micro-Nano Bubble Water Column"
 abstract: >-
-  Source data for a study of how the gas-exchange boundary condition at the water surface
-  and the water depth jointly control dissolved oxygen storage and redistribution in a
-  micro-nano bubble water column, covering 72 h of standing time at three depths with air
-  and oxygen at two gas flow rates.
+  Source data for the article Combined effects of boundary condition and water depth on
+  oxygen storage and redistribution in a micro-nano bubble water column (Journal of Water
+  Process Engineering 94, 2026, 111357).
 authors:
   - family-names: Ma
     given-names: Jun
