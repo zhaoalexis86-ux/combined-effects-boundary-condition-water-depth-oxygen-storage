@@ -12,14 +12,8 @@ Source data for the article *Combined effects of boundary condition and water de
 oxygen storage and redistribution in a micro-nano bubble water column* (Journal of Water
 Process Engineering 94, 2026, 111357).
 
-Micro-nano bubbles (MNBs) are attractive oxygen carriers for water oxygenation, but how
-water depth and the gas-exchange boundary affect the persistence of MNB-associated oxygen
-was previously poorly quantified. The experiments followed oxygen storage after
-hydrodynamic-cavitation MNB aeration for 72 h at three depths (1.0 m ultra-pure water),
-comparing two gases (O₂, air), two gas flow rates (150, 250 mL/min) and two boundary
-conditions (semi-sealed, unsealed). Dissolved oxygen (DO) was measured with optodes, total
-stored oxygen (TSO) by membrane inlet mass spectrometry, and bubble-entrained oxygen (BEO)
-was estimated as TSO − DO.
+The deposit holds the workbook behind the article's Figures 2–9 and Supplementary
+Tables S1–S3; see [**Data workbook**](#data-workbook-datadataxlsx) for the sheet list.
 
 ## Repository contents
 
